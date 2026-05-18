@@ -1,0 +1,3 @@
+5 - length
+
+A stack-based esolang where opcodes are derived from the length of the line the command pointer is currently on :)
